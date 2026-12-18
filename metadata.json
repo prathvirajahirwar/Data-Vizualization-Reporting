@@ -1,0 +1,6 @@
+{
+  "name": "PeoplePulse HR Analytics — Week 3 Visualization & Reporting",
+  "description": "Interactive HR Analytics dashboard, statistical storytelling report, and Microsoft Word (.docx) deliverable builder for Week 3 Data Visualization & Reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
